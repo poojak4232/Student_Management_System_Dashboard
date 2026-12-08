@@ -103,7 +103,7 @@ Follow these steps to run the project on your local machine.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/poojak4232/Student_Management_System_Dashboard
 ```
 
 ### Step 2: Open Project Folder
